@@ -15,6 +15,7 @@
 | [Christian Melchior](https://twitter.com/chrmelchior) | [Realm: Building a mobile database](http://droidcon.nyc/2015/dcnyc/17/) | [Slides](http://www.slideshare.net/ChristianMelchior/realm-building-a-mobile-database)
 | [Arnold Noronha] (https://twitter.com/tdrhq) | [Fast deterministic screenshot tests for Android] (http://droidcon.nyc/2015/dcnyc/23/) | [Slides] (http://www.slideshare.net/ArnoldNoronha/fast-deterministic-screenshot-tests-for-android)
 | [Sebastiano Poggi]() | [Tools of the Trade](droidcon.nyc/2015/dcnyc/54/) | [Slides](https://speakerdeck.com/rock3r/tools-of-the-trade-droidcon-nyc-2015) - [Slides video](http://youtu.be/z9zyQwyO8l0)
+| [Marc Prengemann] (https://twitter.com/winterDroid89) | [Better Code through Lint and Checkstyle] (http://droidcon.nyc/2015/dcnyc/25/) | [Slides] (http://www.slideshare.net/marcprengemann/better-code-through-lint-and-checkstyle)
 | [Dave Smith](https://twitter.com/devunwired) | [Mastering RecyclerView Layouts](http://droidcon.nyc/2015/dcnyc/16/) | [Slides] (https://speakerdeck.com/devunwired/mastering-recyclerview-layouts)
 | [Pierre-Yves Ricau] (https://twitter.com/piwai) | [Detect all memory leaks with LeakCanary!](http://droidcon.nyc/2015/dcnyc/2/) | [Slides] (http://www.slideshare.net/pyricau/detect-all-memory-leaks-with-leakcanary-52148495)
 | [Jake Wharton](https://twitter.com/jakewharton) | [Simple HTTP with Retrofit 2](http://droidcon.nyc/2015/dcnyc/3/) | [Slides](https://speakerdeck.com/jakewharton/simple-http-with-retrofit-2-droidcon-nyc-2015)
