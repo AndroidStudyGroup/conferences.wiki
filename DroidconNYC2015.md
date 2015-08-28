@@ -11,6 +11,6 @@
 | [Pierre-Yves Ricau] (https://twitter.com/piwai) | [Detect all memory leaks with LeakCanary!](http://droidcon.nyc/2015/dcnyc/2/) | [Slides] (http://www.slideshare.net/pyricau/detect-all-memory-leaks-with-leakcanary-52148495)
 | [Mike Wolfson ](https://twitter.com/mikewolfson) | [Material Design Everywhere Using The Android Support Libs](http://droidcon.nyc/2015/dcnyc/62/) | [Slides] (http://prezi.com/bt1tg35gbff7/)
 | [Stephen D'Amico](https://twitter.com/sddamico) | [Continuous Integration for Android Applications](http://droidcon.nyc/2015/dcnyc/30/) | [Slides] (https://speakerdeck.com/sddamico/continuous-integration-for-android-applications)
-
+| [Udi Cohen] (https://twitter.com/Udinic) | [Speed Up Your Apps] (http://droidcon.nyc/2015/dcnyc/13/) | [Slides] (https://speakerdeck.com/udinic/speed-up-your-app-droidcon-nyc-2015)
 
 Please add more! Insert talk so the list is sorted alphabetically by speaker. Thanks!
