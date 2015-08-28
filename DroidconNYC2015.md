@@ -14,6 +14,7 @@
 | [Dan Lew](https://twitter.com/danlew42) | [Using styles and themes without going crazy](http://droidcon.nyc/2015/dcnyc/68/) | [Slides](https://speakerdeck.com/dlew/using-styles-and-themes-without-going-crazy-1)
 | [Jamie McDonald](https://twitter.com/jdamcd) | [Android Engineering for Scale](http://droidcon.nyc/2015/dcnyc/44/) | [Slides](https://speakerdeck.com/jdamcd/android-engineering-for-scale)
 | [Christian Melchior](https://twitter.com/chrmelchior) | [Realm: Building a mobile database](http://droidcon.nyc/2015/dcnyc/17/) | [Slides](http://www.slideshare.net/ChristianMelchior/realm-building-a-mobile-database)
+| [Mark Murphy](https://twitter.com/commonsguy) | [Android M Runtime Permissions](http://droidcon.nyc/2015/dcnyc/81/) | [Slides and projects](https://commonsware.com/presos/droidconNYC2015)
 | [Arnold Noronha] (https://twitter.com/tdrhq) | [Fast deterministic screenshot tests for Android] (http://droidcon.nyc/2015/dcnyc/23/) | [Slides] (http://www.slideshare.net/ArnoldNoronha/fast-deterministic-screenshot-tests-for-android)
 | [Sebastiano Poggi]() | [Tools of the Trade](droidcon.nyc/2015/dcnyc/54/) | [Slides](https://speakerdeck.com/rock3r/tools-of-the-trade-droidcon-nyc-2015) - [Slides video](http://youtu.be/z9zyQwyO8l0)
 | [Marc Prengemann] (https://twitter.com/winterDroid89) | [Better Code through Lint and Checkstyle] (http://droidcon.nyc/2015/dcnyc/25/) | [Slides] (http://www.slideshare.net/marcprengemann/better-code-through-lint-and-checkstyle)
