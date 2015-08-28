@@ -10,7 +10,7 @@
 | [Mike Evans] (https://twitter.com/m_evans10) | [@AnnotationProcessors("ByExample")] (http://droidcon.nyc/2015/dcnyc/40/) | [Slides] (https://speakerdeck.com/michaelevans/at-annotationprocessors-byexample-droidcon-nyc-2015)
 | [Dan Lew](https://twitter.com/danlew42) | [Using styles and themes without going crazy](http://droidcon.nyc/2015/dcnyc/68/) | [Slides](https://speakerdeck.com/dlew/using-styles-and-themes-without-going-crazy-1)
 | [Christian Melchior](https://twitter.com/chrmelchior) | [Realm: Building a mobile database](http://droidcon.nyc/2015/dcnyc/17/) | [Slides](http://www.slideshare.net/ChristianMelchior/realm-building-a-mobile-database)
-| [Arnold Noronha] (https://twitter.com/tdrhq) | [Fast deterministic screenshot tests for Android] (http://droidcon.nyc/2015/dcnyc/23/) | [Slides\ (http://www.slideshare.net/ArnoldNoronha/fast-deterministic-screenshot-tests-for-android)
+| [Arnold Noronha] (https://twitter.com/tdrhq) | [Fast deterministic screenshot tests for Android] (http://droidcon.nyc/2015/dcnyc/23/) | [Slides] (http://www.slideshare.net/ArnoldNoronha/fast-deterministic-screenshot-tests-for-android)
 | [Dave Smith](https://twitter.com/devunwired) | [Mastering RecyclerView Layouts](http://droidcon.nyc/2015/dcnyc/16/) | [Slides] (https://speakerdeck.com/devunwired/mastering-recyclerview-layouts)
 | [Pierre-Yves Ricau] (https://twitter.com/piwai) | [Detect all memory leaks with LeakCanary!](http://droidcon.nyc/2015/dcnyc/2/) | [Slides] (http://www.slideshare.net/pyricau/detect-all-memory-leaks-with-leakcanary-52148495)
 | [Jake Wharton](https://twitter.com/jakewharton) | [Simple HTTP with Retrofit 2](http://droidcon.nyc/2015/dcnyc/3/) | [Slides](https://speakerdeck.com/jakewharton/simple-http-with-retrofit-2-droidcon-nyc-2015)
