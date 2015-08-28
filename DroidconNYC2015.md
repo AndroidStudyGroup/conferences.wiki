@@ -1,8 +1,13 @@
+
 | Speaker | Talk | Links |
 | --------|------|-------|
 | [Chiu-Ki Chan](https://twitter.com/chiuki) | [Advanced Android Espresso](http://droidcon.nyc/2015/dcnyc/6/) | [Slides](http://chiuki.github.io/advanced-android-espresso)
+| [Christian Melchior](https://twitter.com/chrmelchior) | [Realm: Building a mobile database](http://droidcon.nyc/2015/dcnyc/17/) | [Slides](http://www.slideshare.net/ChristianMelchior/realm-building-a-mobile-database)
 | [Dave Smith](https://twitter.com/devunwired) | [Mastering RecyclerView Layouts](http://droidcon.nyc/2015/dcnyc/16/) | [Slides] (https://speakerdeck.com/devunwired/mastering-recyclerview-layouts)
 | [Elliott Chenger](https://twitter.com/Echenger)  | [TextViews and Localization](http://droidcon.nyc/2015/dcnyc/66/) | [Slides](https://speakerdeck.com/erchenger/textviews-and-localization)
 | [Huyen Tue Dao](https://twitter.com/queencodemonkey) | [Android Camera 2 API](http://droidcon.nyc/2015/dcnyc/31/) | [Slides](https://speakerdeck.com/randomlytyping/android-camera-2-api)
+| [Jake Wharton](https://twitter.com/jakewharton) | [Simple HTTP with Retrofit 2](http://droidcon.nyc/2015/dcnyc/3/) | [Slides](https://speakerdeck.com/jakewharton/simple-http-with-retrofit-2-droidcon-nyc-2015)
+| [Pierre-Yves Ricau] (https://twitter.com/piwai) | [Detect all memory leaks with LeakCanary!](http://droidcon.nyc/2015/dcnyc/2/) | [Slides] (http://www.slideshare.net/pyricau/detect-all-memory-leaks-with-leakcanary-52148495)
 | [Siena Aguayo ](https://twitter.com/sienatime) | [Fearless Internationalization and Localization Across the Nations](http://droidcon.nyc/2015/dcnyc/19/) | [Slides] (http://www.slideshare.net/SienaAguayo/fearless-internationalization-and-localization-across-the-nations)
-|[Christian Melchior](https://twitter.com/chrmelchior) | [Realm: Building a mobile database](http://droidcon.nyc/2015/dcnyc/17/) | [Slides](http://www.slideshare.net/ChristianMelchior/realm-building-a-mobile-database)
+
+Please add more! Insert talk so the list is sorted alphabetically by speaker. Thanks!
