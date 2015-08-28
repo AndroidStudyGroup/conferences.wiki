@@ -15,5 +15,6 @@
 | [Pierre-Yves Ricau] (https://twitter.com/piwai) | [Detect all memory leaks with LeakCanary!](http://droidcon.nyc/2015/dcnyc/2/) | [Slides] (http://www.slideshare.net/pyricau/detect-all-memory-leaks-with-leakcanary-52148495)
 | [Jake Wharton](https://twitter.com/jakewharton) | [Simple HTTP with Retrofit 2](http://droidcon.nyc/2015/dcnyc/3/) | [Slides](https://speakerdeck.com/jakewharton/simple-http-with-retrofit-2-droidcon-nyc-2015)
 | [Mike Wolfson ](https://twitter.com/mikewolfson) | [Material Design Everywhere Using The Android Support Libs](http://droidcon.nyc/2015/dcnyc/62/) | [Slides] (http://prezi.com/bt1tg35gbff7/)
+| [Andrea Falcone] (https://twitter.com/asfalcone) | Android Developer Options (droidcon.nyc/2015/dcnyc/22/) | [Slides] (https://speakerdeck.com/asfalcone/android-developer-options)
 
 Please add more! Insert talk so the list is sorted alphabetically by speaker. Thanks!
