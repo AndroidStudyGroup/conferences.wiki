@@ -9,6 +9,7 @@
 | [Huyen Tue Dao](https://twitter.com/queencodemonkey) | [Android Camera 2 API](http://droidcon.nyc/2015/dcnyc/31/) | [Slides](https://speakerdeck.com/randomlytyping/android-camera-2-api)
 | [Mike Evans] (https://twitter.com/m_evans10) | [@AnnotationProcessors("ByExample")] (http://droidcon.nyc/2015/dcnyc/40/) | [Slides] (https://speakerdeck.com/michaelevans/at-annotationprocessors-byexample-droidcon-nyc-2015)
 | [Andrea Falcone] (https://twitter.com/asfalcone) | [Android Developer Options] (http://droidcon.nyc/2015/dcnyc/22/) | [Slides] (https://speakerdeck.com/asfalcone/android-developer-options)
+| [Juan Gomez](https://twitter.com/_juandg) | [Introduction to Functional Reactive Programming](http://droidcon.nyc/2015/dcnyc/33/) | [Slides](https://speakerdeck.com/juandg/intro-to-functional-reactive-programming-droidcon-mtl-2015)
 | [Dan Lew](https://twitter.com/danlew42) | [Using styles and themes without going crazy](http://droidcon.nyc/2015/dcnyc/68/) | [Slides](https://speakerdeck.com/dlew/using-styles-and-themes-without-going-crazy-1)
 | [Christian Melchior](https://twitter.com/chrmelchior) | [Realm: Building a mobile database](http://droidcon.nyc/2015/dcnyc/17/) | [Slides](http://www.slideshare.net/ChristianMelchior/realm-building-a-mobile-database)
 | [Arnold Noronha] (https://twitter.com/tdrhq) | [Fast deterministic screenshot tests for Android] (http://droidcon.nyc/2015/dcnyc/23/) | [Slides] (http://www.slideshare.net/ArnoldNoronha/fast-deterministic-screenshot-tests-for-android)
