@@ -7,7 +7,9 @@
 | [Udi Cohen] (https://twitter.com/Udinic) | [Speed Up Your Apps] (http://droidcon.nyc/2015/dcnyc/13/) | [Slides] (https://speakerdeck.com/udinic/speed-up-your-app-droidcon-nyc-2015)
 | [Stephen D'Amico](https://twitter.com/sddamico) | [Continuous Integration for Android Applications](http://droidcon.nyc/2015/dcnyc/30/) | [Slides] (https://speakerdeck.com/sddamico/continuous-integration-for-android-applications)
 | [Huyen Tue Dao](https://twitter.com/queencodemonkey) | [Android Camera 2 API](http://droidcon.nyc/2015/dcnyc/31/) | [Slides](https://speakerdeck.com/randomlytyping/android-camera-2-api)
-| [Mike Evans] (https://twitter.com/m_evans10) | [@AnnotationProcessors("ByExample")] (http://droidcon.nyc/2015/dcnyc/40/) | [Slides] (https://speakerdeck.com/michaelevans/at-annotationprocessors-byexample-droidcon-nyc-2015)
+| [Mike Evans] (https://twitter.com/m_evans10) | [@AnnotationProcessors("ByExample")] (http://droidcon.nyc/2015/dcnyc/40/) | [Slides] (http
+s://speakerdeck.com/michaelevans/at-annotationprocessors-byexample-droidcon-nyc-2015)
+| [Andrea Falcone] (https://twitter.com/asfalcone) | [Android Developer Options] (http://droidcon.nyc/2015/dcnyc/22/) | [Slides] (https://speakerdeck.com/asfalcone/android-developer-options)
 | [Dan Lew](https://twitter.com/danlew42) | [Using styles and themes without going crazy](http://droidcon.nyc/2015/dcnyc/68/) | [Slides](https://speakerdeck.com/dlew/using-styles-and-themes-without-going-crazy-1)
 | [Christian Melchior](https://twitter.com/chrmelchior) | [Realm: Building a mobile database](http://droidcon.nyc/2015/dcnyc/17/) | [Slides](http://www.slideshare.net/ChristianMelchior/realm-building-a-mobile-database)
 | [Arnold Noronha] (https://twitter.com/tdrhq) | [Fast deterministic screenshot tests for Android] (http://droidcon.nyc/2015/dcnyc/23/) | [Slides] (http://www.slideshare.net/ArnoldNoronha/fast-deterministic-screenshot-tests-for-android)
@@ -15,6 +17,5 @@
 | [Pierre-Yves Ricau] (https://twitter.com/piwai) | [Detect all memory leaks with LeakCanary!](http://droidcon.nyc/2015/dcnyc/2/) | [Slides] (http://www.slideshare.net/pyricau/detect-all-memory-leaks-with-leakcanary-52148495)
 | [Jake Wharton](https://twitter.com/jakewharton) | [Simple HTTP with Retrofit 2](http://droidcon.nyc/2015/dcnyc/3/) | [Slides](https://speakerdeck.com/jakewharton/simple-http-with-retrofit-2-droidcon-nyc-2015)
 | [Mike Wolfson ](https://twitter.com/mikewolfson) | [Material Design Everywhere Using The Android Support Libs](http://droidcon.nyc/2015/dcnyc/62/) | [Slides] (http://prezi.com/bt1tg35gbff7/)
-| [Andrea Falcone] (https://twitter.com/asfalcone) | [Android Developer Options] (droidcon.nyc/2015/dcnyc/22/) | [Slides] (https://speakerdeck.com/asfalcone/android-developer-options)
 
 Please add more! Insert talk so the list is sorted alphabetically by speaker. Thanks!
