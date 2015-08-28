@@ -4,6 +4,7 @@
 | [Siena Aguayo ](https://twitter.com/sienatime) | [Fearless Internationalization and Localization Across the Nations](http://droidcon.nyc/2015/dcnyc/19/) | [Slides] (http://www.slideshare.net/SienaAguayo/fearless-internationalization-and-localization-across-the-nations)
 | [Chiu-Ki Chan](https://twitter.com/chiuki) | [Advanced Android Espresso](http://droidcon.nyc/2015/dcnyc/6/) | [Slides](http://chiuki.github.io/advanced-android-espresso)
 | [Elliott Chenger](https://twitter.com/Echenger)  | [TextViews and Localization](http://droidcon.nyc/2015/dcnyc/66/) | [Slides](https://speakerdeck.com/erchenger/textviews-and-localization)
+| [Eric Cochran](https://twitter.com/Eric_Cochran)  | [Whoa, Views can do that? WindowManager ideas and tricks!](http://droidcon.nyc/2015/dcnyc/14/) | [Slides](https://speakerdeck.com/nightlynexus/whoa-views-can-do-that-windowmanager-ideas-and-tricks)
 | [Udi Cohen] (https://twitter.com/Udinic) | [Speed Up Your Apps] (http://droidcon.nyc/2015/dcnyc/13/) | [Slides] (https://speakerdeck.com/udinic/speed-up-your-app-droidcon-nyc-2015)
 | [Stephen D'Amico](https://twitter.com/sddamico) | [Continuous Integration for Android Applications](http://droidcon.nyc/2015/dcnyc/30/) | [Slides] (https://speakerdeck.com/sddamico/continuous-integration-for-android-applications)
 | [Huyen Tue Dao](https://twitter.com/queencodemonkey) | [Android Camera 2 API](http://droidcon.nyc/2015/dcnyc/31/) | [Slides](https://speakerdeck.com/randomlytyping/android-camera-2-api)
