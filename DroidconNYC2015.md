@@ -25,6 +25,7 @@
 | [Audrey Troutt](https://twitter.com/auditty) | [Android Metaprogramming](http://droidcon.nyc/2015/dcnyc/21/) | [Slides](http://schd.ws/hosted_files/droidconnyc2015/16/Android%20Metaprogramming%20Droidcon%20NY%202015.pdf) - Sketchnotes: [@sienatime](https://twitter.com/sienatime/status/637370378604707840) [@chiuki](https://twitter.com/chiuki/status/637369905147441152) |
 | [Ana Redmond](@anaredmond) | [Animations with SurfaceView](http://droidcon.nyc/2015/dcnyc/29/) | [Slides](http://schd.ws/hosted_files/droidconnyc2015/4a/SurfaceView.pptx) - Sketchnotes: [@sienatime](https://twitter.com/sienatime/status/637340421790789638)
 | [Pierre-Yves Ricau] (https://twitter.com/piwai) | [Detect all memory leaks with LeakCanary!](http://droidcon.nyc/2015/dcnyc/2/) | [Slides] (http://www.slideshare.net/pyricau/detect-all-memory-leaks-with-leakcanary-52148495)
+| [Jacob Tabak] (https://twitter.com/jacobtabak) | [Data Binding Techniques] (http://droidcon.nyc/2015/dcnyc/11/) | [Slides](https://speakerdeck.com/jacobtabak/data-binding-techniques-at-droidcon-nyc-2015)
 | [Jake Wharton](https://twitter.com/jakewharton) | [Simple HTTP with Retrofit 2](http://droidcon.nyc/2015/dcnyc/3/) | [Slides](https://speakerdeck.com/jakewharton/simple-http-with-retrofit-2-droidcon-nyc-2015)
 | [Mike Wolfson ](https://twitter.com/mikewolfson) | [Material Design Everywhere Using The Android Support Libs](http://droidcon.nyc/2015/dcnyc/62/) | [Slides] (http://prezi.com/bt1tg35gbff7/)
 
