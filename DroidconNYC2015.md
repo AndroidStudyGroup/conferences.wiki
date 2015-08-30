@@ -1,7 +1,7 @@
 
 | Speaker | Talk | Links |
 | --------|------|-------|
-| [Audrey Troutt](https://twitter.com/auditty) | [Android Metaprogramming](http://droidcon.nyc/2015/dcnyc/21/) | [Slides](http://schd.ws/hosted_files/droidconnyc2015/16/Android%20Metaprogramming%20Droidcon%20NY%202015.pdf) - Sketchnotes: [@sienatime](https://twitter.com/sienatime/status/637370378604707840) |
+| [Audrey Troutt](https://twitter.com/auditty) | [Android Metaprogramming](http://droidcon.nyc/2015/dcnyc/21/) | [Slides](http://schd.ws/hosted_files/droidconnyc2015/16/Android%20Metaprogramming%20Droidcon%20NY%202015.pdf) - Sketchnotes: [@sienatime](https://twitter.com/sienatime/status/637370378604707840) [@chiuki](https://twitter.com/chiuki/status/637369905147441152) |
 | [Siena Aguayo ](https://twitter.com/sienatime) | [Fearless Internationalization and Localization Across the Nations](http://droidcon.nyc/2015/dcnyc/19/) | [Slides] (http://www.slideshare.net/SienaAguayo/fearless-internationalization-and-localization-across-the-nations)
 | [Chris Banes](https://twitter.com/chrisbanes), [Nick Butcher](https://twitter.com/crafty), [Roman Nurik](https://twitter.com/romannurik) | [What's New in Android UI Engineering](http://droidcon.nyc/2015/dcnyc/71/) | [Slides] (https://goo.gl/photos/9R6ss39caQHLyEmU6) - Sketchnotes: [@chiuki](https://twitter.com/chiuki/status/637267536258707456) [@corey_latislaw](https://twitter.com/corey_latislaw/status/637270696289300480) [@sienatime] (https://twitter.com/sienatime/status/637268172417167361)
 | [Chiu-Ki Chan](https://twitter.com/chiuki) | [Advanced Android Espresso](http://droidcon.nyc/2015/dcnyc/6/) | [Slides](http://chiuki.github.io/advanced-android-espresso) - Sketchnotes: [@sienatime] (https://twitter.com/sienatime/status/636926532464807942)
