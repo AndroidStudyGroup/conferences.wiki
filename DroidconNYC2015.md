@@ -32,4 +32,6 @@
 | [Jake Wharton](https://twitter.com/jakewharton) | [Simple HTTP with Retrofit 2](http://droidcon.nyc/2015/dcnyc/3/) | [Slides](https://speakerdeck.com/jakewharton/simple-http-with-retrofit-2-droidcon-nyc-2015)
 | [Mike Wolfson ](https://twitter.com/mikewolfson) | [Material Design Everywhere Using The Android Support Libs](http://droidcon.nyc/2015/dcnyc/62/) | [Slides] (http://prezi.com/bt1tg35gbff7/)
 
+| [Boris Farber ](https://twitter.com/borisfarber) | [10 ways to improve your Android app](http://droidcon.nyc/2015/dcnyc/62/) | [Slides] (http://www.slideshare.net/seamaster29/10-ways-to-improve-your-android-app)
+
 Please add more! Insert talk so the list is sorted alphabetically by speaker. Thanks!
