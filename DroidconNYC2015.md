@@ -15,6 +15,7 @@
 | [Andrea Falcone] (https://twitter.com/asfalcone) | [Android Developer Options] (http://droidcon.nyc/2015/dcnyc/22/) | [Slides] (https://speakerdeck.com/asfalcone/android-developer-options)
 | [Juan Gomez](https://twitter.com/_juandg) | [Introduction to Functional Reactive Programming](http://droidcon.nyc/2015/dcnyc/33/) | [Slides](https://speakerdeck.com/juandg/intro-to-functional-reactive-programming-droidcon-nyc-2015)
 | [Dan Lew](https://twitter.com/danlew42) | [Using styles and themes without going crazy](http://droidcon.nyc/2015/dcnyc/68/) | [Slides](https://speakerdeck.com/dlew/using-styles-and-themes-without-going-crazy-1)
+| [Yash Prabhu ](https://twitter.com/yashvprabhu) | [Monetizing Android apps on the Play Store](http://droidcon.nyc/2015/dcnyc/34/) | [Slides] ( https://goo.gl/1p9k1r )
 | [Jamie McDonald](https://twitter.com/jdamcd) | [Android Engineering for Scale](http://droidcon.nyc/2015/dcnyc/44/) | [Slides](https://speakerdeck.com/jdamcd/android-engineering-for-scale)
 | [Christian Melchior](https://twitter.com/chrmelchior) | [Realm: Building a mobile database](http://droidcon.nyc/2015/dcnyc/17/) | [Slides](http://www.slideshare.net/ChristianMelchior/realm-building-a-mobile-database) - Sketchnotes: [@sienatime](https://twitter.com/sienatime/status/636993982443163648)
 | [Mark Murphy](https://twitter.com/commonsguy) | [Android M Runtime Permissions](http://droidcon.nyc/2015/dcnyc/81/) | [Slides and projects](https://commonsware.com/presos/droidconNYC2015)
@@ -32,5 +33,6 @@
 | [Jake Wharton](https://twitter.com/jakewharton) | [Simple HTTP with Retrofit 2](http://droidcon.nyc/2015/dcnyc/3/) | [Slides](https://speakerdeck.com/jakewharton/simple-http-with-retrofit-2-droidcon-nyc-2015)
 | [Mike Wolfson ](https://twitter.com/mikewolfson) | [Material Design Everywhere Using The Android Support Libs](http://droidcon.nyc/2015/dcnyc/62/) | [Slides] (http://prezi.com/bt1tg35gbff7/)
 | [Boris Farber ](https://twitter.com/borisfarber) | [10 ways to improve your Android app](http://droidcon.nyc/2015/dcnyc/62/) | [Slides] (http://www.slideshare.net/seamaster29/10-ways-to-improve-your-android-app)
+
 
 Please add more! Insert talk so the list is sorted alphabetically by speaker. Thanks!
