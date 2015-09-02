@@ -35,5 +35,6 @@
 | [Audrey Troutt](https://twitter.com/auditty) | [Android Metaprogramming](http://droidcon.nyc/2015/dcnyc/21/) | [Slides](http://schd.ws/hosted_files/droidconnyc2015/16/Android%20Metaprogramming%20Droidcon%20NY%202015.pdf) - Sketchnotes: [@chiuki](https://twitter.com/chiuki/status/637369905147441152) [@sienatime](https://twitter.com/sienatime/status/637370378604707840) |
 | [Jake Wharton](https://twitter.com/jakewharton) | [Simple HTTP with Retrofit 2](http://droidcon.nyc/2015/dcnyc/3/) | [Slides](https://speakerdeck.com/jakewharton/simple-http-with-retrofit-2-droidcon-nyc-2015)
 | [Mike Wolfson ](https://twitter.com/mikewolfson) | [Material Design Everywhere Using The Android Support Libs](http://droidcon.nyc/2015/dcnyc/62/) | [Slides] (http://prezi.com/bt1tg35gbff7/)
+| [Kaushik Gopal ](https://twitter.com/kaushikgopal) | [Painless UI Testing ](http://droidcon.nyc/2015/dcnyc/41/) | [Slides] (https://speakerdeck.com/kaushikgopal/painless-ui-testing)
 
 Please add more! Insert talk so the list is sorted alphabetically by speaker. Thanks!
