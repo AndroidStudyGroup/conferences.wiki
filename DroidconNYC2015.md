@@ -9,6 +9,7 @@
 | [Eric Cochran](https://twitter.com/Eric_Cochran)  | [Whoa, Views can do that? WindowManager ideas and tricks!](http://droidcon.nyc/2015/dcnyc/14/) | [Slides](https://speakerdeck.com/nightlynexus/whoa-views-can-do-that-windowmanager-ideas-and-tricks)
 | [Udi Cohen] (https://twitter.com/Udinic) | [Speed Up Your Apps] (http://droidcon.nyc/2015/dcnyc/13/) | [Slides] (https://speakerdeck.com/udinic/speed-up-your-app-droidcon-nyc-2015)
 | [Stephen D'Amico](https://twitter.com/sddamico) | [Continuous Integration for Android Applications](http://droidcon.nyc/2015/dcnyc/30/) | [Slides] (https://speakerdeck.com/sddamico/continuous-integration-for-android-applications)
+| [Marcos Paulo Damasceno ](https://twitter.com/marcospaulosd) | [Animation to Guide Us All](http://droidcon.nyc/2015/dcnyc/39/) | [Slides] (https://speakerdeck.com/marcospaulo/animations-to-guide-us-all) - Sketchnotes: [@corey_latislaw](https://twitter.com/corey_latislaw/status/637328848892338176)|
 | [Huyen Tue Dao](https://twitter.com/queencodemonkey) | [Android Camera 2 API](http://droidcon.nyc/2015/dcnyc/31/) | [Slides](https://speakerdeck.com/randomlytyping/android-camera-2-api)
 | [Annyce Davis](https://twitter.com/brwngrldev) | [Be a Good Citizen: Develop Maintainable Apps](http://droidcon.nyc/2015/dcnyc/43/) | [Slides](http://www.slideshare.net/AnnyceDavis/develop-maintainable-apps-droidcon-2015)
 | [Mike Evans] (https://twitter.com/m_evans10) | [@AnnotationProcessors("ByExample")] (http://droidcon.nyc/2015/dcnyc/40/) | [Slides] (https://speakerdeck.com/michaelevans/at-annotationprocessors-byexample-droidcon-nyc-2015) - Sketchnotes: [@auditty](https://twitter.com/auditty/status/637274263486132224)
@@ -16,6 +17,7 @@
 | [Boris Farber](https://twitter.com/borisfarber) | [10 ways to improve your Android app](http://droidcon.nyc/2015/dcnyc/62/) | [Slides] (http://www.slideshare.net/seamaster29/10-ways-to-improve-your-android-app)
 | [Juan Gomez](https://twitter.com/_juandg) | [Introduction to Functional Reactive Programming](http://droidcon.nyc/2015/dcnyc/33/) | [Slides](https://speakerdeck.com/juandg/intro-to-functional-reactive-programming-droidcon-nyc-2015) - Sketchnotes: [@corey_latislaw] (https://twitter.com/corey_latislaw/status/637348294612676609)
 | [Kaushik Gopal ](https://twitter.com/kaushikgopal) | [Painless UI Testing ](http://droidcon.nyc/2015/dcnyc/41/) | [Slides] (https://speakerdeck.com/kaushikgopal/painless-ui-testing) - Sketchnotes: [@corey_latislaw](https://twitter.com/corey_latislaw/status/637362635437133825)
+| [Chuck Greb](https://twitter.com/ecgreb) | [Forks, Fragmentation, and the Future of Android](http://droidcon.nyc/2015/dcnyc/59/) | [Slides](https://speakerdeck.com/ecgreb/forks-fragmentation-and-the-future-of-android)
 | [Logan Johnson](https://twitter.com/loganj) | [Android Forestry](http://droidcon.nyc/2015/dcnyc/46/) | [Slides](https://speakerdeck.com/loganj/android-forestry-droidcon-nyc-2015)
 | [Dan Lew](https://twitter.com/danlew42) | [Using styles and themes without going crazy](http://droidcon.nyc/2015/dcnyc/68/) | [Slides](https://speakerdeck.com/dlew/using-styles-and-themes-without-going-crazy-1)
 | [Jamie McDonald](https://twitter.com/jdamcd) | [Android Engineering for Scale](http://droidcon.nyc/2015/dcnyc/44/) | [Slides](https://speakerdeck.com/jdamcd/android-engineering-for-scale)
@@ -37,7 +39,6 @@
 | [Danielle Emma Vass](https://twitter.com/de_velopment) | [Creating and Publishing Your Own Awesome Open Source Android Libraries](http://droidcon.nyc/2015/dcnyc/18/) | [Slides](http://www.slideshare.net/nijntje1/creating-and-publishing-your-own-awesome-open-source-android-libraries) - Sketchnotes: [@chiuki](https://twitter.com/chiuki/status/637030518115143681)
 | [Jake Wharton](https://twitter.com/jakewharton) | [Simple HTTP with Retrofit 2](http://droidcon.nyc/2015/dcnyc/3/) | [Slides](https://speakerdeck.com/jakewharton/simple-http-with-retrofit-2-droidcon-nyc-2015)
 | [Mike Wolfson ](https://twitter.com/mikewolfson) | [Material Design Everywhere Using The Android Support Libs](http://droidcon.nyc/2015/dcnyc/62/) | [Slides] (http://prezi.com/bt1tg35gbff7/)
-| [Marcos Paulo Damasceno ](https://twitter.com/marcospaulosd) | [Animation to Guide Us All](http://droidcon.nyc/2015/dcnyc/39/) | [Slides] (https://speakerdeck.com/marcospaulo/animations-to-guide-us-all) - Sketchnotes: [@corey_latislaw](https://twitter.com/corey_latislaw/status/637328848892338176)|
 
 
 Please add more! Insert talk so the list is sorted alphabetically by speaker. Thanks!
