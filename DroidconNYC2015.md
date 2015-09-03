@@ -21,7 +21,7 @@
 | [Jamie McDonald](https://twitter.com/jdamcd) | [Android Engineering for Scale](http://droidcon.nyc/2015/dcnyc/44/) | [Slides](https://speakerdeck.com/jdamcd/android-engineering-for-scale)
 | [Christian Melchior](https://twitter.com/chrmelchior) | [Realm: Building a mobile database](http://droidcon.nyc/2015/dcnyc/17/) | [Slides](http://www.slideshare.net/ChristianMelchior/realm-building-a-mobile-database) - Sketchnotes: [@sienatime](https://twitter.com/sienatime/status/636993982443163648)
 | [Mark Murphy](https://twitter.com/commonsguy) | [Android M Runtime Permissions](http://droidcon.nyc/2015/dcnyc/81/) | [Slides and projects](https://commonsware.com/presos/droidconNYC2015)
-| [Lisa Neigut](@niftynei) | [A Pirate’s Guidelines for Android](http://droidcon.nyc/2015/dcnyc/10/) | Sketchnotes: [@sienatime](https://twitter.com/sienatime/status/636976133762908160)
+| [Lisa Neigut](@niftynei) | [A Pirate’s Guidelines for Android](http://droidcon.nyc/2015/dcnyc/10/) | [Slides](https://speakerdeck.com/niftynei/a-pirates-guidelines-for-android) - Sketchnotes: [@sienatime](https://twitter.com/sienatime/status/636976133762908160)
 | [Arnold Noronha] (https://twitter.com/tdrhq) | [Fast deterministic screenshot tests for Android] (http://droidcon.nyc/2015/dcnyc/23/) | [Slides] (http://www.slideshare.net/ArnoldNoronha/fast-deterministic-screenshot-tests-for-android)
 | [Sebastiano Poggi]() | [Tools of the Trade](droidcon.nyc/2015/dcnyc/54/) | [Slides](https://speakerdeck.com/rock3r/tools-of-the-trade-droidcon-nyc-2015) - [Slides video](http://youtu.be/z9zyQwyO8l0)
 | [Yash Prabhu ](https://twitter.com/yashvprabhu) | [Monetizing Android apps on the Play Store](http://droidcon.nyc/2015/dcnyc/34/) | [Slides] ( https://goo.gl/1p9k1r )
