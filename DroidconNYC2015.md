@@ -28,6 +28,7 @@
 | [Mark Murphy](https://twitter.com/commonsguy) | [Android M Runtime Permissions](http://droidcon.nyc/2015/dcnyc/81/) | [Slides and projects](https://commonsware.com/presos/droidconNYC2015)
 | [Lisa Neigut](@niftynei) | [A Pirate’s Guidelines for Android](http://droidcon.nyc/2015/dcnyc/10/) | [Slides](https://speakerdeck.com/niftynei/a-pirates-guidelines-for-android) - Sketchnotes: [@sienatime](https://twitter.com/sienatime/status/636976133762908160)
 | [Arnold Noronha] (https://twitter.com/tdrhq) | [Fast deterministic screenshot tests for Android] (http://droidcon.nyc/2015/dcnyc/23/) | [Slides] (http://www.slideshare.net/ArnoldNoronha/fast-deterministic-screenshot-tests-for-android)
+| [Jake Ouellette](https://twitter.com/jakeout)| [Gradle: From User to Addict](http://droidcon.nyc/2015/dcnyc/15/) | [Slides](https://speakerdeck.com/jakeout/gradle-from-user-to-addict-droidcon-nyc-edition)
 | [Michael Pardo](@pardom) | [Kotlin: New Hope in a Java 6 Wasteland](http://droidcon.nyc/2015/dcnyc/53/) | [Slides](https://speakerdeck.com/pardom/kotlin-new-hope-in-a-java-6-wasteland)
 | [Sebastiano Poggi]() | [Tools of the Trade](droidcon.nyc/2015/dcnyc/54/) | [Slides](https://speakerdeck.com/rock3r/tools-of-the-trade-droidcon-nyc-2015) - [Slides video](http://youtu.be/z9zyQwyO8l0)
 | [Yash Prabhu ](https://twitter.com/yashvprabhu) | [Monetizing Android apps on the Play Store](http://droidcon.nyc/2015/dcnyc/34/) | [Slides] ( https://goo.gl/1p9k1r )
