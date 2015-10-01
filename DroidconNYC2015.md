@@ -32,7 +32,7 @@
 | [Jake Ouellette](https://twitter.com/jakeout)| [Gradle: From User to Addict](http://droidcon.nyc/2015/dcnyc/15/) | [Slides](https://speakerdeck.com/jakeout/gradle-from-user-to-addict-droidcon-nyc-edition)
 | [Michael Pardo](@pardom) | [Kotlin: New Hope in a Java 6 Wasteland](http://droidcon.nyc/2015/dcnyc/53/) | [Slides](https://speakerdeck.com/pardom/kotlin-new-hope-in-a-java-6-wasteland)
 | [Sebastiano Poggi]() | [Tools of the Trade](droidcon.nyc/2015/dcnyc/54/) | [Slides](https://speakerdeck.com/rock3r/tools-of-the-trade-droidcon-nyc-2015) - [Slides video](http://youtu.be/z9zyQwyO8l0)
-| [Yash Prabhu ](https://twitter.com/yashvprabhu) | [Monetizing Android apps on the Play Store](http://droidcon.nyc/2015/dcnyc/34/) | [Slides] ( https://goo.gl/1p9k1r )
+| [Yash Prabhu ](https://twitter.com/yashvprabhu) | [Monetizing Android apps on the Play Store](http://droidcon.nyc/2015/dcnyc/34/) | [Slides] ( https://goo.gl/1p9k1r ) - [Video](https://www.youtube.com/watch?v=N5_t85pFwtw)
 | [Matthew Precious] (https://twitter.com/mattprec) | [Debug Builds: A New Hope] (http://droidcon.nyc/2015/dcnyc/7/) | [Slides] (https://speakerdeck.com/mattprecious/debug-builds-a-new-hope-droidcon-ny-2015)
 | [Marc Prengemann] (https://twitter.com/winterDroid89) | [Better Code through Lint and Checkstyle] (http://droidcon.nyc/2015/dcnyc/25/) | [Slides] (http://www.slideshare.net/marcprengemann/better-code-through-lint-and-checkstyle)
 | [Ana Redmond](@anaredmond) | [Animations with SurfaceView](http://droidcon.nyc/2015/dcnyc/29/) | [Slides](http://schd.ws/hosted_files/droidconnyc2015/4a/SurfaceView.pptx) - Sketchnotes: [@chiuki](https://twitter.com/chiuki/status/637337322053349376) [@sienatime](https://twitter.com/sienatime/status/637340421790789638)
