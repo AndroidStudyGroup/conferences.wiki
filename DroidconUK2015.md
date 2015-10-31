@@ -15,8 +15,8 @@
 | [Jon Reeve](https://twitter.com/themightyjon) | [Reverse engineering is not just for hackers](https://skillsmatter.com/skillscasts/6663-reverse-engineering-is-not-just-for-hackers) | [Slides](https://speakerdeck.com/jonreeve/reverse-engineering-is-not-just-for-hackers) |
 | [Kelly Shuster](https://twitter.com/KellyShuster) | [Accessibility in Action: Technical Solutions to the Accessibility Challenge](https://skillsmatter.com/skillscasts/6725-accessibility-in-action-technical-solutions-to-the-accessibility-challenge) | Sketchnotes: [@corey_latislaw](https://twitter.com/corey_latislaw/status/660120802315132928) |
 | [Etienne Studer](https://twitter.com/etiennestuder) | [Gradle](https://skillsmatter.com/skillscasts/6792-gradle) | Sketchnotes: [@corey_latislaw](https://twitter.com/corey_latislaw/status/659707818472316928) |
+|[Luis G. Valle](https://twitter.com/lgvalle)|Material Animations: show me the code! |[Slides](https://speakerdeck.com/lgvalle/material-animations-show-me-the-code)|
 | [Pascal Welsch](https://twitter.com/passsy), [Wolfram Rittmeyer](https://twitter.com/RittmeyerW) | [RxJava](https://skillsmatter.com/skillscasts/6904-rxjava) | [Slides](https://speakerdeck.com/passsy/get-reactive)|
-| [Jake Wharton](https://twitter.com/JakeWharton) | [Advancing Development with the Kotlin Language](https://skillsmatter.com/skillscasts/6651-advancing-development-with-the-kotlin-language) |
-|[Luis G. Valle](https://twitter.com/lgvalle)|Material Animations: show me the code! |[Slides](https://speakerdeck.com/lgvalle/material-animations-show-me-the-code)| |
+| [Jake Wharton](https://twitter.com/JakeWharton) | [Advancing Development with the Kotlin Language](https://skillsmatter.com/skillscasts/6651-advancing-development-with-the-kotlin-language) | |
 
 Please add more! Insert talk so the list is sorted alphabetically by speaker. Thanks!
