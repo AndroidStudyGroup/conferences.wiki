@@ -4,6 +4,7 @@
 | [Filipe Abrantes](https://twitter.com/fabrantes), [Will Bailey](https://twitter.com/will_bailey) | [Physics UI](https://skillsmatter.com/skillscasts/6723-physics-ui) | |
 | [Mark Allison](https://twitter.com/MarkIAllison) | [Vector All The Things](https://skillsmatter.com/skillscasts/6617-vector-all-the-things) | [Slides & Source](https://bitbucket.org/StylingAndroid/presenterlite) |
 | Olivia Bishop | [React Native for Android](https://skillsmatter.com/skillscasts/6655-react-native-for-android) | |
+| [Nick Butcher](https://twitter.com/crafty), [Ben Weiss](https://twitter.com/keyboardsurfer) | [Meaningful motion](https://skillsmatter.com/skillscasts/6798-meaningful-motion) | [Slides](https://photos.google.com/share/AF1QipMRnZL6gNbS06fnBNtKffRm9HBaxW8iP6w0L1T4nZYLI6s3wi_l8daT6mq4nwPf-w?key=LThZNmFXUUtmNi04bWlEYmVfcWdPenlvaDdCRU13) |
 | [Eric Cochran](https://twitter.com/Eric_Cochran) | [Permissions: Changes that benefit users and devs!](https://skillsmatter.com/skillscasts/6616-permissions-changes-that-benefit-users-and-devs) | [Slides](https://speakerdeck.com/nightlynexus/permissions-changes-that-benefit-users-and-devs) |
 | [Chet Haase](https://twitter.com/chethaase) | [Android for Java Developers](https://skillsmatter.com/skillscasts/6670-keynote-android-for-java-developers) | Sketchnotes: [@corey_latislaw](https://twitter.com/corey_latislaw/status/660032907206094848) |
 | [Xavier Hallade](https://twitter.com/ph0b) | [Power optimization for Android apps](https://skillsmatter.com/skillscasts/6681-power-optimization-for-android-apps) | Sketchnotes: [@corey_latislaw](https://twitter.com/corey_latislaw/status/660111206171152384) |
@@ -18,5 +19,6 @@
 |[Luis G. Valle](https://twitter.com/lgvalle)|Material Animations: show me the code! |[Slides](https://speakerdeck.com/lgvalle/material-animations-show-me-the-code)|
 | [Pascal Welsch](https://twitter.com/passsy), [Wolfram Rittmeyer](https://twitter.com/RittmeyerW) | [RxJava](https://skillsmatter.com/skillscasts/6904-rxjava) | [Slides](https://speakerdeck.com/passsy/get-reactive)|
 | [Jake Wharton](https://twitter.com/JakeWharton) | [Advancing Development with the Kotlin Language](https://skillsmatter.com/skillscasts/6651-advancing-development-with-the-kotlin-language) | [Slides](https://speakerdeck.com/jakewharton/advancing-development-with-kotlin-droidcon-uk-2015) |
+
 
 Please add more! Insert talk so the list is sorted alphabetically by speaker. Thanks!
