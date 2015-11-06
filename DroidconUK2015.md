@@ -3,7 +3,7 @@
 | --------|------|-------|
 | [Filipe Abrantes](https://twitter.com/fabrantes), [Will Bailey](https://twitter.com/will_bailey) | [Physics UI](https://skillsmatter.com/skillscasts/6723-physics-ui) | |
 | [Mark Allison](https://twitter.com/MarkIAllison) | [Vector All The Things](https://skillsmatter.com/skillscasts/6617-vector-all-the-things) | [Slides & Source](https://bitbucket.org/StylingAndroid/presenterlite) |
-| Olivia Bishop | [React Native for Android](https://skillsmatter.com/skillscasts/6655-react-native-for-android) | |
+| Olivia Bishop | [React Native for Android](https://skillsmatter.com/skillscasts/6655-react-native-for-android) | [Slides] (https://speakerdeck.com/obishop/react-native-for-android) |
 | [Nick Butcher](https://twitter.com/crafty), [Ben Weiss](https://twitter.com/keyboardsurfer) | [Meaningful motion](https://skillsmatter.com/skillscasts/6798-meaningful-motion) | [Slides](https://photos.google.com/share/AF1QipMRnZL6gNbS06fnBNtKffRm9HBaxW8iP6w0L1T4nZYLI6s3wi_l8daT6mq4nwPf-w?key=LThZNmFXUUtmNi04bWlEYmVfcWdPenlvaDdCRU13) |
 | [Eric Cochran](https://twitter.com/Eric_Cochran) | [Permissions: Changes that benefit users and devs!](https://skillsmatter.com/skillscasts/6616-permissions-changes-that-benefit-users-and-devs) | [Slides](https://speakerdeck.com/nightlynexus/permissions-changes-that-benefit-users-and-devs) |
 | [Chet Haase](https://twitter.com/chethaase) | [Android for Java Developers](https://skillsmatter.com/skillscasts/6670-keynote-android-for-java-developers) | Sketchnotes: [@corey_latislaw](https://twitter.com/corey_latislaw/status/660032907206094848) |
