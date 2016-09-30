@@ -8,14 +8,14 @@
 | Delyan Kratunov | [Understanding Performance In The Wild](https://droidcon-server.herokuapp.com/showSession/72047) | [Slides] | | |
 | Andrea Falcone | [Supercharging your Android app release with fastlane](https://droidcon-server.herokuapp.com/showSession/72031) | [Slides] | | |
 | Ben Weiss | [Window content transitions explained](https://droidcon-server.herokuapp.com/showSession/72018) | [Slides] | | |
-| Yash Prabhu | [A Material Design guide for Android Developers](https://droidcon-server.herokuapp.com/showSession/72007) | [Slides] | | |
+| [Yash Prabhu](https://twitter.com/yashvprabhu) | [A Material Design guide for Android Developers](https://droidcon-server.herokuapp.com/showSession/72007) | [Slides](https://speakerdeck.com/yprabhu/droidcon-nyc-2016-a-material-design-guide-for-android-developers) [Sample](https://github.com/yprabhu/materialworld) | | |
 | Mario Bodemann | [Virtual Reality in Android (lab)](https://droidcon-server.herokuapp.com/showSession/79300) | [Slides] | | |
 | Benjamin Jaeger | [ListView -&gt; RecyclerView](https://droidcon-server.herokuapp.com/showSession/72048) | [Slides] | | |
 | Hans Dockter | [Deep Dive Into the Gradle-Based Android Build System](https://droidcon-server.herokuapp.com/showSession/72001) | [Slides] | | |
 | Thorben Primke, Lin Wang | [Pushing Android’s Boundaries For Pinterest’s New Look](https://droidcon-server.herokuapp.com/showSession/72009) | [Slides] | | |
 | Eyal LEZMY | [ADB, Break On Through To the Other Side](https://droidcon-server.herokuapp.com/showSession/72032) | [Slides] | | |
 | Kevin Galligan, Jeff Namnum | [Welcome](https://droidcon-server.herokuapp.com/showSession/75100) | [Slides] | | |
-| Kelly Shuster | [Keynote: Android is for Everyone](https://droidcon-server.herokuapp.com/showSession/72006) | [Slides] | | |
+| [Kelly Shuster](https://twitter.com/KellyShuster) | [Keynote: Android is for Everyone](https://droidcon-server.herokuapp.com/showSession/72006) | [Slides] | | |
 | Evan Groth | [Intro to Deep Linking on Android](https://droidcon-server.herokuapp.com/showSession/72107) | [Slides] | | |
 | [Lisa Wray](https://twitter.com/lisawrayz) | [Radical RecyclerView](https://droidcon-server.herokuapp.com/showSession/72000) | [Slides](https://speakerdeck.com/lisawray/radical-recyclerview-droidcon-nyc-2016) [Sample](https://github.com/Genius/groupie) | | [@chiuki](https://twitter.com/chiuki/status/781557953442742272) |
 | Steven Soneff | [Effective Authentication User Experience for Consumer Apps](https://droidcon-server.herokuapp.com/showSession/72033) | [Slides] | | |
@@ -49,11 +49,11 @@
 | Prateek Srivastava | [Persistent Queues with Tape](https://droidcon-server.herokuapp.com/showSession/72105) | [Slides] | | |
 | Sam Edwards | [Espresso: A Screenshot is Worth 1,000 Words](https://droidcon-server.herokuapp.com/showSession/72041) | [Slides] | | |
 | Erik Hellman | [Multi-threading, concurrency and async on Android](https://droidcon-server.herokuapp.com/showSession/72026) | [Slides] | | |
-| [Huyen Tue Dao](https://twitter.com/queencodemonkey) | [Measure, Layout, Draw, Repeat: Custom Views and ViewGroups](https://droidcon-server.herokuapp.com/showSession/72012) | [Slides](https://speakerdeck.com/queencodemonkey/droidcon-nyc-2016-measure-layout-draw-repeat) | | |
+| [Huyen Tue Dao](https://twitter.com/queencodemonkey) | [Measure, Layout, Draw, Repeat: Custom Views and ViewGroups](https://droidcon-server.herokuapp.com/showSession/72012) | [Slides](https://speakerdeck.com/queencodemonkey/droidcon-nyc-2016-measure-layout-draw-repeat) | | [@KellyShuster](https://twitter.com/KellyShuster/status/781881372831019009) |
 | Kevin Barry | [Interprocess communication on Android](https://droidcon-server.herokuapp.com/showSession/72100) | [Slides] | | |
 | Sam Dozor | [Integrating SDKs - secrets, strategies, and automated performance testing](https://droidcon-server.herokuapp.com/showSession/75203) | [Slides] | | |
 | Donn Felker | [Realm - A New Easy to Use Mobile Database &amp; Object Framework](https://droidcon-server.herokuapp.com/showSession/72027) | [Slides] | | |
-| Chris Banes | [Secrets of the Support Library](https://droidcon-server.herokuapp.com/showSession/72019) | [Slides] | | |
+| [Chris Banes](https://twitter.com/chrisbanes) | [Secrets of the Support Library](https://droidcon-server.herokuapp.com/showSession/72019) | [Slides](https://chris.banes.me/dcnyc) | | |
 | Kevin Schultz | [Practical GraphQL for Android](https://droidcon-server.herokuapp.com/showSession/72043) | [Slides] | | |
 | Orly Shoavi | [Mobile SDKs: Use with Caution](https://droidcon-server.herokuapp.com/showSession/72111) | [Slides] | | |
 | Christina Lee | [Kotlin in Production](https://droidcon-server.herokuapp.com/showSession/72014) | [Slides] | | |
