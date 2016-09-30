@@ -60,7 +60,7 @@
 | Jesse Wilson | [Decoding the Secrets of Binary Data](https://droidcon-server.herokuapp.com/showSession/72017) | [Slides] | | |
 | [Ben Oberkfell](https://twitter.com/benlikestocode) | [Fingerprint Authentication In Action](https://droidcon-server.herokuapp.com/showSession/72029) | [Slides & Sample](https://github.com/benoberkfell/android-fingerprint-demo/) | | |
 | Mike Wolfson | [Mastering Material Motion](https://droidcon-server.herokuapp.com/showSession/72028) | [Slides] | | |
-| [Marcos Paulo Damasceno](https://twitter.com/marcospaulosd) | [Delighting Details - Animated Vector Drawables](https://droidcon-server.herokuapp.com/showSession/72030) | [Slides] [Sample](https://github.com/marcospaulo/DroidconNYC2016-AVD) | | |
+| [Marcos Paulo Damasceno](https://twitter.com/marcospaulosd) | [Delighting Details - Animated Vector Drawables](https://droidcon-server.herokuapp.com/showSession/72030) | [Slides](https://speakerdeck.com/marcospaulo/delighting-details-animated-vector-drawables) [Sample](https://github.com/marcospaulo/DroidconNYC2016-AVD) | | |
 | [Ty Smith](https://twitter.com/tsmith) | [Better Android Development with Kotlin and Gradle](https://droidcon-server.herokuapp.com/showSession/72045) | [Slides](https://speakerdeck.com/tysmith/better-android-development-with-kotlin-and-gradle-1) | | |
 | Greg Baugues | [WTF SMS 2FA?](https://droidcon-server.herokuapp.com/showSession/72108) | [Slides] | | |
 | Lisa Martinez Gilpin | [VR for Everyone:  Daydream and Google Play Apps](https://droidcon-server.herokuapp.com/showSession/79401) | [Slides] | | |
