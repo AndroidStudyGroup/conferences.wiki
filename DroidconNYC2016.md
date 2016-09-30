@@ -48,7 +48,7 @@
 | Dan Lew | [Efficient Android Layouts](https://droidcon-server.herokuapp.com/showSession/72011) | [Slides] | | [@KellyShuster](https://twitter.com/KellyShuster/status/781869015287402496) |
 | Prateek Srivastava | [Persistent Queues with Tape](https://droidcon-server.herokuapp.com/showSession/72105) | [Slides] | | |
 | Sam Edwards | [Espresso: A Screenshot is Worth 1,000 Words](https://droidcon-server.herokuapp.com/showSession/72041) | [Slides] | | |
-| Erik Hellman | [Multi-threading, concurrency and async on Android](https://droidcon-server.herokuapp.com/showSession/72026) | [Slides] | | |
+| Erik Hellman | [Multi-threading, concurrency and async on Android](https://droidcon-server.herokuapp.com/showSession/72026) | [Slides] | | [@chiuki](https://twitter.com/chiuki/status/781897987886899200) |
 | [Huyen Tue Dao](https://twitter.com/queencodemonkey) | [Measure, Layout, Draw, Repeat: Custom Views and ViewGroups](https://droidcon-server.herokuapp.com/showSession/72012) | [Slides](https://speakerdeck.com/queencodemonkey/droidcon-nyc-2016-measure-layout-draw-repeat) | | [@KellyShuster](https://twitter.com/KellyShuster/status/781881372831019009) |
 | Kevin Barry | [Interprocess communication on Android](https://droidcon-server.herokuapp.com/showSession/72100) | [Slides] | | |
 | Sam Dozor | [Integrating SDKs - secrets, strategies, and automated performance testing](https://droidcon-server.herokuapp.com/showSession/75203) | [Slides] | | |
