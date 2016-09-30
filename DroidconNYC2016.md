@@ -46,7 +46,7 @@
 | [Raveesh Bhalla](https://twitter.com/raveeshbhalla) | [Designing for the Next Billion](https://droidcon-server.herokuapp.com/showSession/72046) | [Slides](https://docs.google.com/presentation/d/1TiXPgsdofdnOx3XaXyCZ8_n4Lhn9ethW8X4fRS9pYKI/edit#slide=id.p) | | |
 | Eric Lafortune | [The Jack and Jill build system](https://droidcon-server.herokuapp.com/showSession/72025) | [Slides] | | |
 | Dan Lew | [Efficient Android Layouts](https://droidcon-server.herokuapp.com/showSession/72011) | [Slides] | | [@KellyShuster](https://twitter.com/KellyShuster/status/781869015287402496) |
-| Prateek Srivastava | [Persistent Queues with Tape](https://droidcon-server.herokuapp.com/showSession/72105) | [Slides] | | |
+| [Prateek Srivastava](https://twitter.com/f2prateek) | [Persistent Queues with Tape](https://droidcon-server.herokuapp.com/showSession/72105) | [Slides](https://speakerdeck.com/f2prateek/persistent-queues-with-tape) | | |
 | Sam Edwards | [Espresso: A Screenshot is Worth 1,000 Words](https://droidcon-server.herokuapp.com/showSession/72041) | [Slides] | | |
 | Erik Hellman | [Multi-threading, concurrency and async on Android](https://droidcon-server.herokuapp.com/showSession/72026) | [Slides] | | [@chiuki](https://twitter.com/chiuki/status/781897987886899200) |
 | [Huyen Tue Dao](https://twitter.com/queencodemonkey) | [Measure, Layout, Draw, Repeat: Custom Views and ViewGroups](https://droidcon-server.herokuapp.com/showSession/72012) | [Slides](https://speakerdeck.com/queencodemonkey/droidcon-nyc-2016-measure-layout-draw-repeat) | | [@KellyShuster](https://twitter.com/KellyShuster/status/781881372831019009) |
@@ -56,17 +56,17 @@
 | [Chris Banes](https://twitter.com/chrisbanes) | [Secrets of the Support Library](https://droidcon-server.herokuapp.com/showSession/72019) | [Slides](https://banes.me/dcnyc16) | | [@KellyShuster](https://twitter.com/KellyShuster/status/781889298870173696) |
 | Kevin Schultz | [Practical GraphQL for Android](https://droidcon-server.herokuapp.com/showSession/72043) | [Slides] | | |
 | Orly Shoavi | [Mobile SDKs: Use with Caution](https://droidcon-server.herokuapp.com/showSession/72111) | [Slides] | | |
-| Christina Lee | [Kotlin in Production](https://droidcon-server.herokuapp.com/showSession/72014) | [Slides] | | |
+| Christina Lee | [Kotlin in Production](https://droidcon-server.herokuapp.com/showSession/72014) | [Slides] | | [@KellyShuster](https://twitter.com/KellyShuster) |
 | Jesse Wilson | [Decoding the Secrets of Binary Data](https://droidcon-server.herokuapp.com/showSession/72017) | [Slides] | | |
 | [Ben Oberkfell](https://twitter.com/benlikestocode) | [Fingerprint Authentication In Action](https://droidcon-server.herokuapp.com/showSession/72029) | [Slides & Sample](https://github.com/benoberkfell/android-fingerprint-demo/) | | |
 | Mike Wolfson | [Mastering Material Motion](https://droidcon-server.herokuapp.com/showSession/72028) | [Slides] | | |
-| Marcos Paulo Damasceno | [Delighting Details - Animated Vector Drawables](https://droidcon-server.herokuapp.com/showSession/72030) | [Slides] | | |
-| Ty Smith | [Better Android Development with Kotlin and Gradle](https://droidcon-server.herokuapp.com/showSession/72045) | [Slides] | | |
+| [Marcos Paulo Damasceno](https://twitter.com/marcospaulosd) | [Delighting Details - Animated Vector Drawables](https://droidcon-server.herokuapp.com/showSession/72030) | [Slides] [Sample](https://github.com/marcospaulo/DroidconNYC2016-AVD) | | |
+| [Ty Smith](https://twitter.com/tsmith) | [Better Android Development with Kotlin and Gradle](https://droidcon-server.herokuapp.com/showSession/72045) | [Slides](https://speakerdeck.com/tysmith/better-android-development-with-kotlin-and-gradle-1) | | |
 | Greg Baugues | [WTF SMS 2FA?](https://droidcon-server.herokuapp.com/showSession/72108) | [Slides] | | |
 | Lisa Martinez Gilpin | [VR for Everyone:  Daydream and Google Play Apps](https://droidcon-server.herokuapp.com/showSession/79401) | [Slides] | | |
 | Kang Zhang | [Instagram Architecture at Scale](https://droidcon-server.herokuapp.com/showSession/72110) | [Slides] | | |
-| Nick Butcher | [Animatable](https://droidcon-server.herokuapp.com/showSession/72004) | [Slides] | | |
-| Alec Strong | [Embracing SQL Without Abstraction](https://droidcon-server.herokuapp.com/showSession/72042) | [Slides] | | |
+| [Nick Butcher](https://twitter.com/crafty) | [Animatable](https://droidcon-server.herokuapp.com/showSession/72004) | [Slides](https://speakerdeck.com/tysmith/better-android-development-with-kotlin-and-gradle-1) | | |
+| [Alec Strong](https://twitter.com/Strongolopolis) | [Embracing SQL Without Abstraction](https://droidcon-server.herokuapp.com/showSession/72042) | [Slides](https://speakerdeck.com/alecstrong/embracing-sql-without-abstraction) | | |
 | Rich King | [Keeping it Clean](https://droidcon-server.herokuapp.com/showSession/72106) | [Slides] | | |
 | Jacob Tabak | [Advanced Data Binding in Practice](https://droidcon-server.herokuapp.com/showSession/72015) | [Slides] | | |
 | Philippe Breault | [Android Studio Like a Boss](https://droidcon-server.herokuapp.com/showSession/72010) | [Slides] | | |
