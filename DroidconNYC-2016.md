@@ -17,12 +17,12 @@
 | Kevin Galligan, Jeff Namnum | [Welcome](https://droidcon-server.herokuapp.com/showSession/75100) | [Slides] | | |
 | Kelly Shuster | [Keynote: Android is for Everyone](https://droidcon-server.herokuapp.com/showSession/72006) | [Slides] | | |
 | Evan Groth | [Intro to Deep Linking on Android](https://droidcon-server.herokuapp.com/showSession/72107) | [Slides] | | |
-| Lisa Wray | [Radical RecyclerView](https://droidcon-server.herokuapp.com/showSession/72000) | [Slides] | | |
+| [Lisa Wray](https://twitter.com/lisawrayz) | [Radical RecyclerView](https://droidcon-server.herokuapp.com/showSession/72000) | [Slides](https://speakerdeck.com/lisawray/radical-recyclerview-droidcon-nyc-2016) [Sample](https://github.com/Genius/groupie) | | [@chiuki](https://twitter.com/chiuki/status/781557953442742272) |
 | Steven Soneff | [Effective Authentication User Experience for Consumer Apps](https://droidcon-server.herokuapp.com/showSession/72033) | [Slides] | | |
 | Etienne Caron | [Developing Apps for Daydream and Project Tango ](https://droidcon-server.herokuapp.com/showSession/72016) | [Slides] | | |
 | Alexey Zakharov | [Domain-Driven design by example for Android apps](https://droidcon-server.herokuapp.com/showSession/72034) | [Slides] | | |
 | [Jake Wharton](https://twitter.com/jakewharton) | [Looking Ahead to RxJava 2](https://droidcon-server.herokuapp.com/showSession/72002) | [Slides](https://speakerdeck.com/jakewharton/looking-ahead-to-rxjava-2-droidcon-nyc-2016) | | |
-| Amanda Hill | [Expandable RecyclerViews and You](https://droidcon-server.herokuapp.com/showSession/72102) | [Slides] | | |
+| [Amanda Hill](https://twitter.com/mandybess) | [Expandable RecyclerViews and You](https://droidcon-server.herokuapp.com/showSession/72102) | [Slides](https://speakerdeck.com/mandybess/droidcon-nyc-2016-expandable-recyclerview-and-you) | | [@chiuki](https://twitter.com/chiuki/status/781573075221487616) |
 | [Ryan Harter](https://twitter.com/rharter) | [@Eliminate(&quot;Boilerplate&quot;)](https://droidcon-server.herokuapp.com/showSession/72022) | [Slides](https://speakerdeck.com/rharter/at-eliminate-boilerplate-1) | | |
 | Evan Groth | [Intro to Deep Linking on Android](https://droidcon-server.herokuapp.com/showSession/79301) | [Slides] | | |
 | Elliott Chenger | [How to achieve the best experience for Multi-Window:](https://droidcon-server.herokuapp.com/showSession/72035) | [Slides] | | |
