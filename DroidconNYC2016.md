@@ -53,7 +53,7 @@
 | Kevin Barry | [Interprocess communication on Android](https://droidcon-server.herokuapp.com/showSession/72100) | [Slides] | | |
 | Sam Dozor | [Integrating SDKs - secrets, strategies, and automated performance testing](https://droidcon-server.herokuapp.com/showSession/75203) | [Slides] | | |
 | Donn Felker | [Realm - A New Easy to Use Mobile Database &amp; Object Framework](https://droidcon-server.herokuapp.com/showSession/72027) | [Slides] | | |
-| [Chris Banes](https://twitter.com/chrisbanes) | [Secrets of the Support Library](https://droidcon-server.herokuapp.com/showSession/72019) | [Slides](https://chris.banes.me/dcnyc) | | [@KellyShuster](https://twitter.com/KellyShuster/status/781889298870173696) |
+| [Chris Banes](https://twitter.com/chrisbanes) | [Secrets of the Support Library](https://droidcon-server.herokuapp.com/showSession/72019) | [Slides](https://banes.me/dcnyc16) | | [@KellyShuster](https://twitter.com/KellyShuster/status/781889298870173696) |
 | Kevin Schultz | [Practical GraphQL for Android](https://droidcon-server.herokuapp.com/showSession/72043) | [Slides] | | |
 | Orly Shoavi | [Mobile SDKs: Use with Caution](https://droidcon-server.herokuapp.com/showSession/72111) | [Slides] | | |
 | Christina Lee | [Kotlin in Production](https://droidcon-server.herokuapp.com/showSession/72014) | [Slides] | | |
