@@ -21,12 +21,12 @@
 | Steven Soneff | [Effective Authentication User Experience for Consumer Apps](https://droidcon-server.herokuapp.com/showSession/72033) | [Slides] | | |
 | Etienne Caron | [Developing Apps for Daydream and Project Tango ](https://droidcon-server.herokuapp.com/showSession/72016) | [Slides] | | |
 | Alexey Zakharov | [Domain-Driven design by example for Android apps](https://droidcon-server.herokuapp.com/showSession/72034) | [Slides] | | |
-| Jake Wharton | [Looking Ahead to RxJava 2](https://droidcon-server.herokuapp.com/showSession/72002) | [Slides] | | |
+| [Jake Wharton](https://twitter.com/jakewharton) | [Looking Ahead to RxJava 2](https://droidcon-server.herokuapp.com/showSession/72002) | [Slides](https://speakerdeck.com/jakewharton/looking-ahead-to-rxjava-2-droidcon-nyc-2016) | | |
 | Amanda Hill | [Expandable RecyclerViews and You](https://droidcon-server.herokuapp.com/showSession/72102) | [Slides] | | |
 | [Ryan Harter](https://twitter.com/rharter) | [@Eliminate(&quot;Boilerplate&quot;)](https://droidcon-server.herokuapp.com/showSession/72022) | [Slides](https://speakerdeck.com/rharter/at-eliminate-boilerplate-1) | | |
 | Evan Groth | [Intro to Deep Linking on Android](https://droidcon-server.herokuapp.com/showSession/79301) | [Slides] | | |
 | Elliott Chenger | [How to achieve the best experience for Multi-Window:](https://droidcon-server.herokuapp.com/showSession/72035) | [Slides] | | |
-| Dave Smith | [ConstraintLayout, Inside and Out](https://droidcon-server.herokuapp.com/showSession/72003) | [Slides] | | |
+| [Dave Smith](https://twitter.com/devunwired) | [ConstraintLayout, Inside and Out](https://droidcon-server.herokuapp.com/showSession/72003) | [Slides](https://t.co/iOPEmVHg2Z) [Sample](https://github.com/devunwired/layout-pancake) | | |
 | Corey Latislaw | [Android for All](https://droidcon-server.herokuapp.com/showSession/72020) | [Slides] | | |
 | Liam Spradlin | [Mutative design: What&apos;s New with Project Phoebe](https://droidcon-server.herokuapp.com/showSession/72013) | [Slides] | | |
 | Eric Leong | [Analyzing Scroll Performance](https://droidcon-server.herokuapp.com/showSession/72101) | [Slides] | | |
