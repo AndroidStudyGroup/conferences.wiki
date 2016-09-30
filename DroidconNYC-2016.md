@@ -2,7 +2,7 @@
 
 | Speaker | Talk | Slides | Video | Sketchnotes |
 | --------|------|--------|-------|-------------|
-| Vikram Bodicherla | [Why should you care about coldstart and how?](https://droidcon-server.herokuapp.com/showSession/72104) | [Slides] | | |
+| [Vikram Bodicherla](https://twitter.com/vikramb0) | [Why should you care about coldstart and how?](https://droidcon-server.herokuapp.com/showSession/72104) | [Slides](https://speakerdeck.com/vikrambodicherla/coldstart-why-should-you-care-and-how-droidcon-sep-16) | | |
 | Todd Burner | [Actionable insights with Fabric](https://droidcon-server.herokuapp.com/showSession/72109) | [Slides] | | |
 | Mario Bodemann | [Virtual Reality in Android or Daydreaming about Cardboards](https://droidcon-server.herokuapp.com/showSession/72038) | [Slides] | | |
 | Delyan Kratunov | [Understanding Performance In The Wild](https://droidcon-server.herokuapp.com/showSession/72047) | [Slides] | | |
@@ -17,7 +17,7 @@
 | Kevin Galligan, Jeff Namnum | [Welcome](https://droidcon-server.herokuapp.com/showSession/75100) | [Slides] | | |
 | [Kelly Shuster](https://twitter.com/KellyShuster) | [Keynote: Android is for Everyone](https://droidcon-server.herokuapp.com/showSession/72006) | [Slides] | | |
 | Evan Groth | [Intro to Deep Linking on Android](https://droidcon-server.herokuapp.com/showSession/72107) | [Slides] | | |
-| [Lisa Wray](https://twitter.com/lisawrayz) | [Radical RecyclerView](https://droidcon-server.herokuapp.com/showSession/72000) | [Slides](https://speakerdeck.com/lisawray/radical-recyclerview-droidcon-nyc-2016) [Sample](https://github.com/Genius/groupie) | | [@chiuki](https://twitter.com/chiuki/status/781557953442742272) |
+| [Lisa Wray](https://twitter.com/lisawrayz) | [Radical RecyclerView](https://droidcon-server.herokuapp.com/showSession/72000) | [Slides](https://speakerdeck.com/lisawray/radical-recyclerview-droidcon-nyc-2016) [Sample](https://github.com/Genius/groupie) | | [@chiuki](https://twitter.com/chiuki/status/781557953442742272) [@corey_latislaw](https://twitter.com/corey_latislaw/status/781593747993796613) |
 | Steven Soneff | [Effective Authentication User Experience for Consumer Apps](https://droidcon-server.herokuapp.com/showSession/72033) | [Slides] | | |
 | Etienne Caron | [Developing Apps for Daydream and Project Tango ](https://droidcon-server.herokuapp.com/showSession/72016) | [Slides] | | |
 | Alexey Zakharov | [Domain-Driven design by example for Android apps](https://droidcon-server.herokuapp.com/showSession/72034) | [Slides] | | |
@@ -29,7 +29,7 @@
 | [Dave Smith](https://twitter.com/devunwired) | [ConstraintLayout, Inside and Out](https://droidcon-server.herokuapp.com/showSession/72003) | [Slides](https://t.co/iOPEmVHg2Z) [Sample](https://github.com/devunwired/layout-pancake) | | |
 | Corey Latislaw | [Android for All](https://droidcon-server.herokuapp.com/showSession/72020) | [Slides] | | |
 | Liam Spradlin | [Mutative design: What&apos;s New with Project Phoebe](https://droidcon-server.herokuapp.com/showSession/72013) | [Slides] | | |
-| Eric Leong | [Analyzing Scroll Performance](https://droidcon-server.herokuapp.com/showSession/72101) | [Slides] | | |
+| [Eric Leong](https://twitter.com/ericwleong) | [Analyzing Scroll Performance](https://droidcon-server.herokuapp.com/showSession/72101) | [Slides](http://ericleong.me/talks/scroll-performance/) | | |
 | Chuck Greb | [Testable Android Architecture](https://droidcon-server.herokuapp.com/showSession/72049) | [Slides] | | |
 | Nitya Narasimhan | [Know your user: Using Firebase Analytics for Audience Tracking &amp; Targeting](https://droidcon-server.herokuapp.com/showSession/72024) | [Slides] | | |
 | Iñaqui Delgado | [Customizing Your Real Time Video on Android](https://droidcon-server.herokuapp.com/showSession/79400) | [Slides] | | |
@@ -38,7 +38,7 @@
 | Doug Stevenson | [Play Services Task API](https://droidcon-server.herokuapp.com/showSession/75300) | [Slides] | | |
 | Kevin Galligan | [J2objc for fun and profit](https://droidcon-server.herokuapp.com/showSession/75205) | [Slides] | | |
 | Eric Cochran | [JobScheduler is the Unavoidable Better Future.](https://droidcon-server.herokuapp.com/showSession/72037) | [Slides] | | |
-| [Florina Muntenescu](https://twitter.com/FMuntenescu) | [A Journey Through MV Wonderland](https://droidcon-server.herokuapp.com/showSession/72021) | [Slides](http://www.slideshare.net/FlorinaMuntenescu/a-journey-through-mv-wonderland-66570666) | | |
+| [Florina Muntenescu](https://twitter.com/FMuntenescu) | [A Journey Through MV Wonderland](https://droidcon-server.herokuapp.com/showSession/72021) | [Slides](http://www.slideshare.net/FlorinaMuntenescu/a-journey-through-mv-wonderland-66570666) | | [@chiuki](https://twitter.com/chiuki/status/781620206993076224) |
 | Michael Cook | [How to Build a Material Icon: The Basics (Workshop)](https://droidcon-server.herokuapp.com/showSession/72044) | [Slides] | | |
 | Mark Murphy | [Draggin&apos; and Droppin&apos;](https://droidcon-server.herokuapp.com/showSession/72005) | [Slides] | | |
 | Michael Bailey | [How LayoutInflater works](https://droidcon-server.herokuapp.com/showSession/72008) | [Slides] | | |
@@ -58,7 +58,7 @@
 | Orly Shoavi | [Mobile SDKs: Use with Caution](https://droidcon-server.herokuapp.com/showSession/72111) | [Slides] | | |
 | Christina Lee | [Kotlin in Production](https://droidcon-server.herokuapp.com/showSession/72014) | [Slides] | | |
 | Jesse Wilson | [Decoding the Secrets of Binary Data](https://droidcon-server.herokuapp.com/showSession/72017) | [Slides] | | |
-| Ben Oberkfell | [Fingerprint Authentication In Action](https://droidcon-server.herokuapp.com/showSession/72029) | [Slides] | | |
+| [Ben Oberkfell](https://twitter.com/benlikestocode) | [Fingerprint Authentication In Action](https://droidcon-server.herokuapp.com/showSession/72029) | [Slides & Sample](https://github.com/benoberkfell/android-fingerprint-demo/) | | |
 | Mike Wolfson | [Mastering Material Motion](https://droidcon-server.herokuapp.com/showSession/72028) | [Slides] | | |
 | Marcos Paulo Damasceno | [Delighting Details - Animated Vector Drawables](https://droidcon-server.herokuapp.com/showSession/72030) | [Slides] | | |
 | Ty Smith | [Better Android Development with Kotlin and Gradle](https://droidcon-server.herokuapp.com/showSession/72045) | [Slides] | | |
