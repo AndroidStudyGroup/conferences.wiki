@@ -56,7 +56,7 @@
 | [Chris Banes](https://twitter.com/chrisbanes) | [Secrets of the Support Library](https://droidcon-server.herokuapp.com/showSession/72019) | [Slides](https://banes.me/dcnyc16) | | [@KellyShuster](https://twitter.com/KellyShuster/status/781889298870173696) |
 | Kevin Schultz | [Practical GraphQL for Android](https://droidcon-server.herokuapp.com/showSession/72043) | [Slides] | | |
 | Orly Shoavi | [Mobile SDKs: Use with Caution](https://droidcon-server.herokuapp.com/showSession/72111) | [Slides] | | |
-| Christina Lee | [Kotlin in Production](https://droidcon-server.herokuapp.com/showSession/72014) | [Slides] | | [@KellyShuster](https://twitter.com/KellyShuster) |
+| Christina Lee | [Kotlin in Production](https://droidcon-server.herokuapp.com/showSession/72014) | [Slides](https://christinalee.github.io/Slides/slides-master/kotlin/#/) | | [@KellyShuster](https://twitter.com/KellyShuster) |
 | Jesse Wilson | [Decoding the Secrets of Binary Data](https://droidcon-server.herokuapp.com/showSession/72017) | [Slides] | | |
 | [Ben Oberkfell](https://twitter.com/benlikestocode) | [Fingerprint Authentication In Action](https://droidcon-server.herokuapp.com/showSession/72029) | [Slides & Sample](https://github.com/benoberkfell/android-fingerprint-demo/) | | |
 | Mike Wolfson | [Mastering Material Motion](https://droidcon-server.herokuapp.com/showSession/72028) | [Slides] | | |
