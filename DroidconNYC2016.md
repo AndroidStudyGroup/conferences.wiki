@@ -65,7 +65,7 @@
 | [Greg Baugues](https://twitter.com/greggyb) | [WTF SMS 2FA?](https://droidcon-server.herokuapp.com/showSession/72108) | [Slides] | [Video](https://www.youtube.com/watch?v=B8N5UWap8iY) | |
 | Lisa Martinez Gilpin | [VR for Everyone:  Daydream and Google Play Apps](https://droidcon-server.herokuapp.com/showSession/79401) | [Slides] | | |
 | Kang Zhang | [Instagram Architecture at Scale](https://droidcon-server.herokuapp.com/showSession/72110) | [Slides] | | |
-| [Nick Butcher](https://twitter.com/crafty) | [Animatable](https://droidcon-server.herokuapp.com/showSession/72004) | [Slides](https://speakerdeck.com/tysmith/better-android-development-with-kotlin-and-gradle-1) | [Video](https://www.youtube.com/watch?v=Q-Z2NlFvdHM) | |
+| [Nick Butcher](https://twitter.com/crafty) | [Animatable](https://droidcon-server.herokuapp.com/showSession/72004) | [Slides](https://speakerdeck.com/tysmith/better-android-development-with-kotlin-and-gradle-1) | [Video](https://www.youtube.com/watch?v=86p1GPEv_fY) | |
 | [Alec Strong](https://twitter.com/Strongolopolis) | [Embracing SQL Without Abstraction](https://droidcon-server.herokuapp.com/showSession/72042) | [Slides](https://speakerdeck.com/alecstrong/embracing-sql-without-abstraction) | | |
 | Rich King | [Keeping it Clean](https://droidcon-server.herokuapp.com/showSession/72106) | [Slides] | | |
 | [Jacob Tabak](https://twitter.com/JacobTabak) | [Advanced Data Binding in Practice](https://droidcon-server.herokuapp.com/showSession/72015) | [Slides] | | |
