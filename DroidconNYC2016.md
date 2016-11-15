@@ -12,7 +12,7 @@
 | [Mario Bodemann](https://twitter.com/mariobodemann) | [Virtual Reality in Android (lab)](https://droidcon-server.herokuapp.com/showSession/79300) | [Slides] | | |
 | Benjamin Jaeger | [ListView -&gt; RecyclerView](https://droidcon-server.herokuapp.com/showSession/72048) | [Slides] | | |
 | [Hans Dockter](https://twitter.com/hans_d) | [Deep Dive Into the Gradle-Based Android Build System](https://droidcon-server.herokuapp.com/showSession/72001) | [Slides] | | |
-| [Thorben Primke](https://twitter.com/tprimke), Lin Wang | [Pushing Android’s Boundaries For Pinterest’s New Look](https://droidcon-server.herokuapp.com/showSession/72009) | [Slides] | | |
+| [Thorben Primke](https://twitter.com/tprimke), Lin Wang | [Pushing Android’s Boundaries For Pinterest’s New Look](https://droidcon-server.herokuapp.com/showSession/72009) | [Slides] | [Video](https://www.youtube.com/watch?v=Fzes0bgQda4) | |
 | [Eyal LEZMY](https://twitter.com/eyal_lezmy) | [ADB, Break On Through To the Other Side](https://droidcon-server.herokuapp.com/showSession/72032) | [Slides] | | |
 | [Kevin Galligan](https://twitter.com/kpgalligan), [Jeff Namnum](https://twitter.com/namnum) | [Welcome](https://droidcon-server.herokuapp.com/showSession/75100) | [Slides] | | |
 | [Kelly Shuster](https://twitter.com/KellyShuster) | [Keynote: Android is for Everyone](https://droidcon-server.herokuapp.com/showSession/72006) | [Slides] |  [Video](https://www.youtube.com/watch?v=fBz5M3CbhYw) |
@@ -22,7 +22,7 @@
 | [Etienne Caron](https://twitter.com/kanawish) | [Developing Apps for Daydream and Project Tango ](https://droidcon-server.herokuapp.com/showSession/72016) | [Slides] | | |
 | [Alexey Zakharov](https://twitter.com/azakharov) | [Domain-Driven design by example for Android apps](https://droidcon-server.herokuapp.com/showSession/72034) | [Slides] | | |
 | [Jake Wharton](https://twitter.com/jakewharton) | [Looking Ahead to RxJava 2](https://droidcon-server.herokuapp.com/showSession/72002) | [Slides](https://speakerdeck.com/jakewharton/looking-ahead-to-rxjava-2-droidcon-nyc-2016) | [Video](https://www.youtube.com/watch?v=hcxMtomE6fI) | |
-| [Amanda Hill](https://twitter.com/mandybess) | [Expandable RecyclerViews and You](https://droidcon-server.herokuapp.com/showSession/72102) | [Slides](https://speakerdeck.com/mandybess/droidcon-nyc-2016-expandable-recyclerview-and-you) | | [@chiuki](https://twitter.com/chiuki/status/781573075221487616) |
+| [Amanda Hill](https://twitter.com/mandybess) | [Expandable RecyclerViews and You](https://droidcon-server.herokuapp.com/showSession/72102) | [Slides](https://speakerdeck.com/mandybess/droidcon-nyc-2016-expandable-recyclerview-and-you) | [Video](https://www.youtube.com/watch?v=lxzu6izFyTM) | [@chiuki](https://twitter.com/chiuki/status/781573075221487616) |
 | [Ryan Harter](https://twitter.com/rharter) | [@Eliminate(&quot;Boilerplate&quot;)](https://droidcon-server.herokuapp.com/showSession/72022) | [Slides](https://speakerdeck.com/rharter/at-eliminate-boilerplate-1) | [Video](https://www.youtube.com/watch?v=NBkl_SIHUr8) | |
 | [Evan Groth](https://twitter.com/EvanGroth) | [Intro to Deep Linking on Android](https://droidcon-server.herokuapp.com/showSession/79301) | [Slides] | | |
 | [Elliott Chenger](https://twitter.com/Echenger) | [How to achieve the best experience for Multi-Window:](https://droidcon-server.herokuapp.com/showSession/72035) | [Slides](https://speakerdeck.com/erchenger/how-to-achieve-the-best-experience-for-multi-window) | | |
@@ -33,14 +33,14 @@
 | [Chuck Greb](https://twitter.com/ecgreb) | [Testable Android Architecture](https://droidcon-server.herokuapp.com/showSession/72049) | [Slides](https://speakerdeck.com/ecgreb/testable-android-architecture) | [Video](https://www.youtube.com/watch?v=lo3tooMU3gc) | |
 | [Nitya Narasimhan](https://twitter.com/nitya) | [Know your user: Using Firebase Analytics for Audience Tracking &amp; Targeting](https://droidcon-server.herokuapp.com/showSession/72024) | [Slides] | [Video](https://www.youtube.com/watch?v=oRBRCovSGQk) | |
 | [Iñaqui Delgado](https://twitter.com/InaquiDelgado) | [Customizing Your Real Time Video on Android](https://droidcon-server.herokuapp.com/showSession/79400) | [Slides] | | |
-| [Gautam Korlam](https://twitter.com/kageiit) | [Lightning fast Android builds with Gradle + Buck](https://droidcon-server.herokuapp.com/showSession/72039) | [Slides] | | |
+| [Gautam Korlam](https://twitter.com/kageiit) | [Lightning fast Android builds with Gradle + Buck](https://droidcon-server.herokuapp.com/showSession/72039) | [Slides] | [Video](https://www.youtube.com/watch?v=j6CiHlapado) | |
 | [Matt Precious](https://twitter.com/mattprec) | [Stealing the Web’s Best Feature](https://droidcon-server.herokuapp.com/showSession/72023) | [Slides](https://speakerdeck.com/mattprecious/stealing-the-webs-best-feature-droidcon-ny-2016) | | |
 | [Doug Stevenson](https://twitter.com/CodingDoug) | [Play Services Task API](https://droidcon-server.herokuapp.com/showSession/75300) | [Slides] | | |
 | [Kevin Galligan](https://twitter.com/kpgalligan) | [J2objc for fun and profit](https://droidcon-server.herokuapp.com/showSession/75205) | [Slides] | [Video](https://www.youtube.com/watch?v=aZxN6xw47p4) | |
 | [Eric Cochran](https://twitter.com/Eric_Cochran) | [JobScheduler is the Unavoidable Better Future.](https://droidcon-server.herokuapp.com/showSession/72037) | [Slides] | | |
 | [Florina Muntenescu](https://twitter.com/FMuntenescu) | [A Journey Through MV Wonderland](https://droidcon-server.herokuapp.com/showSession/72021) | [Slides](http://www.slideshare.net/FlorinaMuntenescu/a-journey-through-mv-wonderland-66570666) | [Video](https://www.youtube.com/watch?v=QrbhPcbZv0I) | [@chiuki](https://twitter.com/chiuki/status/781620206993076224) |
 | Michael Cook | [How to Build a Material Icon: The Basics (Workshop)](https://droidcon-server.herokuapp.com/showSession/72044) | [Slides] | | |
-| [Mark Murphy](https://twitter.com/commonsguy) | [Draggin&apos; and Droppin&apos;](https://droidcon-server.herokuapp.com/showSession/72005) | [Slides] | | |
+| [Mark Murphy](https://twitter.com/commonsguy) | [Draggin&apos; and Droppin&apos;](https://droidcon-server.herokuapp.com/showSession/72005) | [Slides] | [Video](https://www.youtube.com/watch?v=XCbGxN4c8b0) | |
 | [Michael Bailey](https://twitter.com/yogurtearl) | [How LayoutInflater works](https://droidcon-server.herokuapp.com/showSession/72008) | [Slides] | [Video](https://www.youtube.com/watch?v=Y06wmVIFlsw) | |
 | Chris Austin | [Meetup in the Making](https://droidcon-server.herokuapp.com/showSession/72040) | [Slides] | [Video](https://www.youtube.com/watch?v=d-7BVeIEgMc) | |
 | [Raveesh Bhalla](https://twitter.com/raveeshbhalla) | [Designing for the Next Billion](https://droidcon-server.herokuapp.com/showSession/72046) | [Slides](https://docs.google.com/presentation/d/1TiXPgsdofdnOx3XaXyCZ8_n4Lhn9ethW8X4fRS9pYKI/edit#slide=id.p) | [Video](https://www.youtube.com/watch?v=93W2gHCp3Go) | |
@@ -69,5 +69,5 @@
 | [Alec Strong](https://twitter.com/Strongolopolis) | [Embracing SQL Without Abstraction](https://droidcon-server.herokuapp.com/showSession/72042) | [Slides](https://speakerdeck.com/alecstrong/embracing-sql-without-abstraction) | | |
 | Rich King | [Keeping it Clean](https://droidcon-server.herokuapp.com/showSession/72106) | [Slides] | | |
 | [Jacob Tabak](https://twitter.com/JacobTabak) | [Advanced Data Binding in Practice](https://droidcon-server.herokuapp.com/showSession/72015) | [Slides] | | |
-| [Philippe Breault](https://twitter.com/pbreault) | [Android Studio Like a Boss](https://droidcon-server.herokuapp.com/showSession/72010) | [Slides] | | |
+| [Philippe Breault](https://twitter.com/pbreault) | [Android Studio Like a Boss](https://droidcon-server.herokuapp.com/showSession/72010) | [Slides] | [Video](https://www.youtube.com/watch?v=XMS8CxuLai0) | |
 | [Kristin Marsicano](https://twitter.com/kristinmars), Zack Simon | [Close the Loop: Designing and Developing Together](https://droidcon-server.herokuapp.com/showSession/72036) | [Slides] | | |
